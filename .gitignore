@@ -1,0 +1,8 @@
+test_uart
+test_uart.exe
+*.o
+*.d
+.vscode/
+.idea/
+__pycache__/
+*.pyc
