@@ -63,11 +63,11 @@ uart-frame-parser/
 ## Build and test
 
 Requires GCC (or any C99 compiler).  
-On Windows: use [MSYS2/MinGW](https://www.msys2.org/) or WSL.
+On Windows: use [MSYS2/MinGW](https://www.msys2.org/), WSL, or the MinGW bundled with CodeBlocks / CLion.
 
 ```bash
 make test
-# Expected: All tests passed. (N/N)
+# Expected: All tests passed. (29/29)
 ```
 
 ---
